@@ -1,0 +1,9 @@
+body{margin:0;font-family:Arial;background:#f4f6f9}
+header{background:#0f172a;color:white;text-align:center;padding:40px}
+nav{background:#2563eb;text-align:center;padding:10px}
+nav a{color:white;margin:0 15px;text-decoration:none}
+section{background:white;margin:30px;padding:30px;border-radius:10px}
+.card{background:#e5e7eb;padding:20px;margin:10px;border-radius:8px}
+button{background:#2563eb;color:white;border:none;padding:10px}
+.hidden{display:none}
+footer{background:#0f172a;color:white;text-align:center;padding:15px}
